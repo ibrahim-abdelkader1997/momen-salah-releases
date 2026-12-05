@@ -5,9 +5,9 @@
 | | |
 |---|---|
 | **اسم الحزمة** | `com.ibrahimabdelkader.momen` |
-| **الإصدار الأخير** | `2.0.1` — versionCode **9** |
+| **الإصدار الأخير** | `2.0.2` — versionCode **10** |
 | **النظام** | Android 8.0 (API 26) وأحدث |
-| **حجم APK** | 20,108,821 بايت (≈ 19.2 ميغابايت) |
+| **حجم APK** | 20,058,698 بايت (≈ 19.1 ميغابايت) |
 | **الترخيص** | مجاني للاستخدام الشخصي، والتراخيص والمصادر موثّقة داخل التطبيق |
 
 ---
@@ -15,7 +15,7 @@
 ## التحميل
 
 - **أحدث إصدار مباشر (APK):**
-  [تحميل Momen-Prayer-v2.0.1-full-stable.apk](https://github.com/ibrahim-abdelkader1997/momen-salah-releases/releases/download/v2.0.1/Momen-Prayer-v2.0.1-full-stable.apk)
+  [تحميل Momen-Prayer-v2.0.2-full-stable.apk](https://github.com/ibrahim-abdelkader1997/momen-salah-releases/releases/download/v2.0.2/Momen-Prayer-v2.0.2-full-stable.apk)
 - **صفحة الإصدارات على GitHub:**
   [momen-salah-releases/releases](https://github.com/ibrahim-abdelkader1997/momen-salah-releases/releases)
 - **صفحة التطبيق على APKPure:**
@@ -27,7 +27,7 @@
 
 ## أبرز الأقسام والمزايا
 
-### 🎨 التصميم (v2.0.1)
+### 🎨 التصميم (v2.0.2)
 - هوية «مؤمن» العصرية: لوحة ألوان زمردية/ذهبية داكنة (Material 3)، خطوط **Cairo / Amiri / IBM Plex Mono**، بطاقات نغمية، زوايا مدوّرة، ودعم كامل لـ RTL والوضع الليلي.
 - صور خلفية مرخّصة من Wikimedia Commons مضغوطة داخل التطبيق مع تدرج حماية ونمط هندسي احتياطي.
 - مراجعة تمرير/قصّ لكل الشاشات: لا تعارض تمرير، وشريط التنقّل السفلي لا يخفي آخر المحتوى.
@@ -78,26 +78,26 @@
 
 ---
 
-## التحقق من الملف (v2.0.1)
+## التحقق من الملف (v2.0.2)
 
 ```
-SHA-256: 3010bdd2421d79322285a1ef5570d33572fa52c24a1b7bc54c92232ae1067041
-Size:    20,108,821 bytes
+SHA-256: ac26deb35670a94909c56d00444f642b40b712500aa7b05a304eaff4bdd80a30
+Size:    20,058,698 bytes
 Package: com.ibrahimabdelkader.momen
-Version: 2.0.1 (versionCode 9)
+Version: 2.0.2 (versionCode 10)
 ```
 
 للتحقق على Linux/macOS:
 
 ```bash
-sha256sum Momen-Prayer-v2.0.1-full-stable.apk
+sha256sum Momen-Prayer-v2.0.2-full-stable.apk
 ```
 
 ---
 
 ## التثبيت
 
-1. نزّل ملف `Momen-Prayer-v2.0.1-full-stable.apk` من رابط التحميل أعلاه.
+1. نزّل ملف `Momen-Prayer-v2.0.2-full-stable.apk` من رابط التحميل أعلاه.
 2. من إعدادات الهاتف اسمح بتثبيت التطبيقات من هذا المصدر إن طُلب ذلك.
 3. افتح الملف واتبع خطوات التثبيت.
 4. عند التحديث فوق إصدار قديم، ثبّت فوقه مباشرة للحفاظ على البيانات.
